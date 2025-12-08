@@ -62,8 +62,13 @@
   "block.the_vault.ore_petzanite_vault_stone": "Venturite Ore - Vault Stone",
   "block.the_vault.ore_petzanite_white": "Venturite Ore - Diorite",
   "block.the_vault.treasure_door_petzanite": "Venturite Treasure Door",
-  "block.the_vault.vault_platinum": "Archangel",
-  "block.the_vault.vault_gold": "Angel",
-  "block.the_vault.vault_silver": "Demon",
-  "block.the_vault.vault_bronze": "Imp"
+  "item.the_vault.gem_sparkletine": "Yovnium Gem",
+  "item.the_vault.key_sparkletine": "Yovnium Key",
+  "item.the_vault.cluster_sparkletine": "Yovnium Cluster",
+  "item.the_vault.chunk_sparkletine": "Yovnium Chunk",
+  "block.the_vault.ore_sparkletine": "Yovnium Ore",
+  "block.the_vault.ore_sparkletine_stone": "Yovnium Ore - Stone",
+  "block.the_vault.ore_sparkletine_vault_stone": "Yovnium Ore - Vault Stone",
+  "block.the_vault.ore_sparkletine_white": "Yovnium Ore - Diorite",
+  "block.the_vault.treasure_door_sparkletine": "Yovnium Treasure Door"
 }
