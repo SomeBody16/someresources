@@ -79,5 +79,17 @@
   "block.the_vault.ore_xenium_stone": "Yovnium Ore - Stone",
   "block.the_vault.ore_xenium_vault_stone": "Yovnium Ore - Vault Stone",
   "block.the_vault.ore_xenium_white": "Yovnium Ore - Diorite",
-  "block.the_vault.treasure_door_xenium": "Yovnium Treasure Door"
+  "block.the_vault.treasure_door_xenium": "Yovnium Treasure Door",
+  "block.the_vault.block_gem_benitoite": "H.E.R.B.I.E. Block",
+  "block.the_vault.block_gem_benitoite_slab": "H.E.R.B.I.E. Slab",
+  "block.the_vault.block_gem_benitoite_stairs": "H.E.R.B.I.E. Stairs",
+  "block.the_vault.block_gem_benitoite_wall": "H.E.R.B.I.E. Wall",
+  "block.the_vault.ore_benitoite": "H.E.R.B.I.E. Ore",
+  "block.the_vault.ore_benitoite_stone": "H.E.R.B.I.E. Ore - Stone",
+  "block.the_vault.ore_benitoite_vault_stone": "H.E.R.B.I.E. Ore - Vault Stone",
+  "block.the_vault.ore_benitoite_white": "H.E.R.B.I.E. Ore - Diorite",
+  "item.the_vault.benitoite_gemstone": "H.E.R.B.I.E. Gemstone",
+  "item.the_vault.extraordinary_benitoite": "Extraordinary H.E.R.B.I.E.",
+  "item.the_vault.gem_benitoite": "H.E.R.B.I.E. Gem",
+  "item.the_vault.perfect_benitoite": "Perfect H.E.R.B.I.E."
 }
